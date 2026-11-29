@@ -10013,4 +10013,17 @@ export const TOOLS: Tool[] = [
     website: 'https://www.producthunt.com/products/airoom',
     tags: ["new","rss","auto-discovered"],
     imageUrl: 'https://picsum.photos/seed/1795890961080/400/300'
+  },
+  {
+    id: '1795910740926',
+    name: 'RetainIQ',
+    // Sanitize description: escape quotes AND remove newlines to prevent syntax errors
+    description: 'Discussion             |             Link...', 
+    category: Category.PRODUCTIVITY,
+    rating: 0,
+    reviewCount: 0,
+    pricing: PricingModel.FREEMIUM,
+    website: 'https://www.producthunt.com/products/retainiq-2',
+    tags: ["new","rss","auto-discovered"],
+    imageUrl: 'https://picsum.photos/seed/1795910740926/400/300'
   }];
