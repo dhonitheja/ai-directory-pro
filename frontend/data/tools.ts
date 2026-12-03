@@ -10052,4 +10052,30 @@ export const TOOLS: Tool[] = [
     website: 'https://www.producthunt.com/products/mai-image-2-3',
     tags: ["new","rss","auto-discovered"],
     imageUrl: 'https://picsum.photos/seed/1796102018005/400/300'
+  },
+  {
+    id: '1796334727408',
+    name: 'Wiro AI',
+    // Sanitize description: escape quotes AND remove newlines to prevent syntax errors
+    description: 'Discussion             |             Link...', 
+    category: Category.PRODUCTIVITY,
+    rating: 0,
+    reviewCount: 0,
+    pricing: PricingModel.FREEMIUM,
+    website: 'https://www.producthunt.com/products/wiro-ai',
+    tags: ["new","rss","auto-discovered"],
+    imageUrl: 'https://picsum.photos/seed/1796334727408/400/300'
+  },
+  {
+    id: '1796334727411',
+    name: 'MAI Realtime 1',
+    // Sanitize description: escape quotes AND remove newlines to prevent syntax errors
+    description: 'Discussion             |             Link...', 
+    category: Category.PRODUCTIVITY,
+    rating: 0,
+    reviewCount: 0,
+    pricing: PricingModel.FREEMIUM,
+    website: 'https://www.producthunt.com/products/mai-image-2-3',
+    tags: ["new","rss","auto-discovered"],
+    imageUrl: 'https://picsum.photos/seed/1796334727411/400/300'
   }];
