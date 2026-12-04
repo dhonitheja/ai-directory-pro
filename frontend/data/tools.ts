@@ -10091,4 +10091,17 @@ export const TOOLS: Tool[] = [
     website: 'https://www.producthunt.com/products/mozilla-ai',
     tags: ["new","rss","auto-discovered"],
     imageUrl: 'https://picsum.photos/seed/1796381408046/400/300'
+  },
+  {
+    id: '1796412529423',
+    name: 'Google Search Console AI Insights',
+    // Sanitize description: escape quotes AND remove newlines to prevent syntax errors
+    description: 'Discussion             |             Link...', 
+    category: Category.PRODUCTIVITY,
+    rating: 0,
+    reviewCount: 0,
+    pricing: PricingModel.FREEMIUM,
+    website: 'https://www.producthunt.com/products/google',
+    tags: ["new","rss","auto-discovered"],
+    imageUrl: 'https://picsum.photos/seed/1796412529423/400/300'
   }];
