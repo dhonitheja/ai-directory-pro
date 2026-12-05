@@ -10104,4 +10104,17 @@ export const TOOLS: Tool[] = [
     website: 'https://www.producthunt.com/products/google',
     tags: ["new","rss","auto-discovered"],
     imageUrl: 'https://picsum.photos/seed/1796412529423/400/300'
+  },
+  {
+    id: '1796436402980',
+    name: 'AI Mobile Testing',
+    // Sanitize description: escape quotes AND remove newlines to prevent syntax errors
+    description: 'Discussion             |             Link...', 
+    category: Category.PRODUCTIVITY,
+    rating: 0,
+    reviewCount: 0,
+    pricing: PricingModel.FREEMIUM,
+    website: 'https://www.producthunt.com/products/qa-tech',
+    tags: ["new","rss","auto-discovered"],
+    imageUrl: 'https://picsum.photos/seed/1796436402980/400/300'
   }];
