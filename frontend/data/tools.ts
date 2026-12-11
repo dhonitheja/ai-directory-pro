@@ -10169,4 +10169,17 @@ export const TOOLS: Tool[] = [
     website: 'https://www.producthunt.com/products/smooth-ai-2',
     tags: ["new","rss","auto-discovered"],
     imageUrl: 'https://picsum.photos/seed/1796954600948/400/300'
+  },
+  {
+    id: '1797014590301',
+    name: 'Altertable.ai',
+    // Sanitize description: escape quotes AND remove newlines to prevent syntax errors
+    description: 'Discussion             |             Link...', 
+    category: Category.PRODUCTIVITY,
+    rating: 0,
+    reviewCount: 0,
+    pricing: PricingModel.FREEMIUM,
+    website: 'https://www.producthunt.com/products/altertable',
+    tags: ["new","rss","auto-discovered"],
+    imageUrl: 'https://picsum.photos/seed/1797014590301/400/300'
   }];
