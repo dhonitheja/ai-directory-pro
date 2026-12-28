@@ -10351,4 +10351,30 @@ export const TOOLS: Tool[] = [
     website: 'https://www.producthunt.com/products/second-brain-cloudflare',
     tags: ["new","rss","auto-discovered"],
     imageUrl: 'https://picsum.photos/seed/1798312138923/400/300'
+  },
+  {
+    id: '1798448033718',
+    name: 'AI Engineering from Scratch',
+    // Sanitize description: escape quotes AND remove newlines to prevent syntax errors
+    description: 'Discussion             |             Link...', 
+    category: Category.PRODUCTIVITY,
+    rating: 0,
+    reviewCount: 0,
+    pricing: PricingModel.FREEMIUM,
+    website: 'https://www.producthunt.com/products/ai-engineering-from-scratch',
+    tags: ["new","rss","auto-discovered"],
+    imageUrl: 'https://picsum.photos/seed/1798448033718/400/300'
+  },
+  {
+    id: '1798448033722',
+    name: 'AIWriteBook',
+    // Sanitize description: escape quotes AND remove newlines to prevent syntax errors
+    description: 'Discussion             |             Link...', 
+    category: Category.PRODUCTIVITY,
+    rating: 0,
+    reviewCount: 0,
+    pricing: PricingModel.FREEMIUM,
+    website: 'https://www.producthunt.com/products/aiwritebook',
+    tags: ["new","rss","auto-discovered"],
+    imageUrl: 'https://picsum.photos/seed/1798448033722/400/300'
   }];
