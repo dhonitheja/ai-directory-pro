@@ -10377,4 +10377,17 @@ export const TOOLS: Tool[] = [
     website: 'https://www.producthunt.com/products/aiwritebook',
     tags: ["new","rss","auto-discovered"],
     imageUrl: 'https://picsum.photos/seed/1798448033722/400/300'
+  },
+  {
+    id: '1798633266826',
+    name: 'GitHub Copilot Automations for JetBrains',
+    // Sanitize description: escape quotes AND remove newlines to prevent syntax errors
+    description: 'Discussion             |             Link...', 
+    category: Category.PRODUCTIVITY,
+    rating: 0,
+    reviewCount: 0,
+    pricing: PricingModel.FREEMIUM,
+    website: 'https://www.producthunt.com/products/github-copilot',
+    tags: ["new","rss","auto-discovered"],
+    imageUrl: 'https://picsum.photos/seed/1798633266826/400/300'
   }];
