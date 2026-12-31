@@ -10390,4 +10390,17 @@ export const TOOLS: Tool[] = [
     website: 'https://www.producthunt.com/products/github-copilot',
     tags: ["new","rss","auto-discovered"],
     imageUrl: 'https://picsum.photos/seed/1798633266826/400/300'
+  },
+  {
+    id: '1798677803718',
+    name: 'AI USB Hub',
+    // Sanitize description: escape quotes AND remove newlines to prevent syntax errors
+    description: 'Discussion             |             Link...', 
+    category: Category.PRODUCTIVITY,
+    rating: 0,
+    reviewCount: 0,
+    pricing: PricingModel.FREEMIUM,
+    website: 'https://www.producthunt.com/products/ai-usb-hub',
+    tags: ["new","rss","auto-discovered"],
+    imageUrl: 'https://picsum.photos/seed/1798677803718/400/300'
   }];
